@@ -40,6 +40,13 @@ except Exception as e:
     input("\n  Press Enter to exit...")
     sys.exit(1)
 
+# Ensure movement dir exists — reverie.py crashes writing movement files without it
+storage_root = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)),
+    'environment', 'frontend_server', 'storage'
+)
+os.makedirs(os.path.join(storage_root, target, 'movement'), exist_ok=True)
+
 # Open browser to live view
 subprocess.Popen('start http://localhost:8000/simulator_home', shell=True)
 
