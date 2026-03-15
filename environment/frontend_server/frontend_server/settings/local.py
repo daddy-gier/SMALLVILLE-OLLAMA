@@ -39,7 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'translator',
     'corsheaders',
-    'storages',
+    # 'storages',  # disabled for local use
 ]
 
 MIDDLEWARE = [
