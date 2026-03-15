@@ -1,0 +1,32 @@
+{
+  "Arianna Gier": {
+    "maze": "the_ville",
+    "x": 72,
+    "y": 14
+  },
+  "Lee Gier": {
+    "maze": "the_ville",
+    "x": 126,
+    "y": 46
+  },
+  "Maria Lopez": {
+    "maze": "the_ville",
+    "x": 123,
+    "y": 57
+  },
+  "Sam Chen": {
+    "maze": "the_ville",
+    "x": 94,
+    "y": 18
+  },
+  "Jordan Wright": {
+    "maze": "the_ville",
+    "x": 65,
+    "y": 19
+  },
+  "Casey Park": {
+    "maze": "the_ville",
+    "x": 86,
+    "y": 18
+  }
+}
